@@ -1,3 +1,5 @@
+/* TODO: стили компонентов должны объявляться там где сами компоненты находятся (так конечно сработает в маленьком(очень) проекте, но лучше нормально сделать, темболее у тебя есть styled-components) */
+
 .form {
   display: flex;
   flex-direction: column;
@@ -7,7 +9,7 @@
   padding: 16px;
 }
 
-.form input:not([type='checkbox']),
+.form input:not([type="checkbox"]),
 .form select {
   width: 100%;
   padding: 8px;
